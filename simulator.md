@@ -4,7 +4,7 @@
 
 ### 问题描述
 
-![const](https://github.com/thuliangjz/kite/blob/master/doc/const.svg)
+[[blob/master/doc/const.svg]]
 
 受力分析如图，风筝在空中受到重力和绳子的拉力以及由于收到风的作用而产生的拉力(F_d)和升力(F_l)。其中：
 
