@@ -4,11 +4,11 @@
 
 ### 问题描述
 
-![const](https://raw.githubusercontent.com/wiki/thuliangjz/kite/doc/const.png)
+![const](doc/2D/const.png)
 
 受力分析如图，风筝在空中受到重力和绳子的拉力以及由于收到风的作用而产生的拉力(F_d)和升力(F_l)。其中：
 
-![f_df_l](https://raw.githubusercontent.com/wiki/thuliangjz/kite/doc/formular_fd_fl.png)
+![f_df_l](doc/2D/formular_fd_fl.png)
 
 F_d和F_l与风筝面积(A)，空气密度(rho)，风相对风筝速度(V_rel)的平方以及一个由受风角度(上图中的alpha角)决定的函数（分别记为C_d和C_l）成正比关系。**在定常问题下，由于风筝不动，V_rel=V_wind**
 
@@ -18,7 +18,7 @@ F_d和F_l与风筝面积(A)，空气密度(rho)，风相对风筝速度(V_rel)�
 
 根据受力平衡以及几何约束，消去拉力最终得到：
 
-![zero_function](https://raw.githubusercontent.com/wiki/thuliangjz/kite/doc/formular_zero.png)
+![zero_function](doc/2D/formular_zero.png)
 
 C_l和C_d可能是任意给定的函数（实际过程中可能是通过对采样点进行差值得到的分段线性函数），没有解析解，所以采用数值方法，通过二分法得到一个可能的phi角。
 
@@ -32,7 +32,7 @@ C_l和C_d可能是任意给定的函数（实际过程中可能是通过对采�
 
 ### 问题描述
 
-![dynamic](https://raw.githubusercontent.com/wiki/thuliangjz/kite/doc/dynamic.png)
+![dynamic](doc/2D/dynamic.png)
 
 风筝受力个数不发生改变，但是此时风筝具有速度，v_rel与v_wind不再相同。同时绳子不一定是固定的，有一个装置控制着绳子的收缩（或者释放）速度`v_control`。在给定与定常问题中相同的数据外，还给定起始时刻，风筝的位矢和速度（矢量），以及各个时刻的`v_control`，求以后一段时间内风筝的运动轨迹。
 
@@ -40,11 +40,11 @@ C_l和C_d可能是任意给定的函数（实际过程中可能是通过对采�
 
 在给定位矢和速度的情况下，风筝的受力只有拉力T不知道，但是由于拉力始终沿着绳子的方向，故可以使用角动量守恒消去T：
 
-![angular_momentum](https://raw.githubusercontent.com/wiki/thuliangjz/kite/doc/formular_am.png)
+![angular_momentum](doc/2D/formular_am.png)
 
 转化成代数式并化简：
 
-![deriv_v_vertical](https://raw.githubusercontent.com/wiki/thuliangjz/kite/doc/formular_deriv_vv.png)
+![deriv_v_vertical](doc/2D/formular_deriv_vv.png)
 
 这里将风筝的速度分解为沿绳子的速度v_parallel和垂直于风筝的速度v_vertical，同时使用行列式来计算二维向量的向量积。
 
